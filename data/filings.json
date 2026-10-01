@@ -1,0 +1,42 @@
+{
+  "AAPL": {
+    "company": "Apple Inc.",
+    "cik": "0000320193",
+    "accession": "0000320193-25-000079",
+    "filed": "2025-10-31",
+    "period_end": "2025-09-27",
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm"
+  },
+  "MSFT": {
+    "company": "MICROSOFT CORP",
+    "cik": "0000789019",
+    "accession": "0001193125-26-323660",
+    "filed": "2026-07-29",
+    "period_end": "2026-06-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm"
+  },
+  "AMZN": {
+    "company": "AMAZON COM INC",
+    "cik": "0001018724",
+    "accession": "0001018724-26-000004",
+    "filed": "2026-02-06",
+    "period_end": "2025-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm"
+  },
+  "GOOGL": {
+    "company": "Alphabet Inc.",
+    "cik": "0001652044",
+    "accession": "0001652044-26-000018",
+    "filed": "2026-02-05",
+    "period_end": "2025-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm"
+  },
+  "NVDA": {
+    "company": "NVIDIA CORP",
+    "cik": "0001045810",
+    "accession": "0001045810-26-000021",
+    "filed": "2026-02-25",
+    "period_end": "2026-01-25",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+  }
+}
