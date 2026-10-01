@@ -1,0 +1,8 @@
+{
+  "passages": 730,
+  "model": "text-embedding-3-small",
+  "usd": 0.007316380000000001,
+  "in_tokens": 365819,
+  "out_tokens": 0,
+  "calls": 8
+}
