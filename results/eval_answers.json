@@ -1,0 +1,697 @@
+[
+  {
+    "type": "number",
+    "ticker": "AAPL",
+    "question": "What was Apple's total revenue for the fiscal year ended September 27, 2025?",
+    "truth_millions": 416161,
+    "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "found": true,
+    "answer": "Apple\u2019s total revenue for the fiscal year ended September 27, 2025 was $416.161 billion, reported as total net sales of $416,161 million for 2025. [AAPL-0057]",
+    "value_usd_millions": 416161,
+    "citations": [
+      "AAPL-0057"
+    ],
+    "retrieved": [
+      "AAPL-0064",
+      "AAPL-0050",
+      "AAPL-0057",
+      "AAPL-0080",
+      "AAPL-0070",
+      "AAPL-0061"
+    ],
+    "correct": true,
+    "citation_supports": true
+  },
+  {
+    "type": "number",
+    "ticker": "AAPL",
+    "question": "What was Apple's net income for the fiscal year ended September 27, 2025?",
+    "truth_millions": 112010,
+    "xbrl_concept": "NetIncomeLoss",
+    "found": true,
+    "answer": "Apple\u2019s net income for the fiscal year ended September 27, 2025 was $112,010 million. [AAPL-0057]",
+    "value_usd_millions": 112010,
+    "citations": [
+      "AAPL-0057"
+    ],
+    "retrieved": [
+      "AAPL-0057",
+      "AAPL-0050",
+      "AAPL-0080",
+      "AAPL-0070",
+      "AAPL-0061",
+      "AAPL-0075"
+    ],
+    "correct": true,
+    "citation_supports": true
+  },
+  {
+    "type": "number",
+    "ticker": "AAPL",
+    "question": "What was Apple's operating income for the fiscal year ended September 27, 2025?",
+    "truth_millions": 133050,
+    "xbrl_concept": "OperatingIncomeLoss",
+    "found": true,
+    "answer": "Apple\u2019s operating income for the fiscal year ended September 27, 2025 was $133,050 million. [AAPL-0057]",
+    "value_usd_millions": 133050,
+    "citations": [
+      "AAPL-0057"
+    ],
+    "retrieved": [
+      "AAPL-0057",
+      "AAPL-0050",
+      "AAPL-0070",
+      "AAPL-0080",
+      "AAPL-0061",
+      "AAPL-0072"
+    ],
+    "correct": true,
+    "citation_supports": true
+  },
+  {
+    "type": "number",
+    "ticker": "AAPL",
+    "question": "What was Apple's total assets as of September 27, 2025?",
+    "truth_millions": 359241,
+    "xbrl_concept": "Assets",
+    "found": true,
+    "answer": "Apple\u2019s total assets as of September 27, 2025 were $359,241 million for fiscal year 2025.",
+    "value_usd_millions": 359241,
+    "citations": [
+      "AAPL-0058"
+    ],
+    "retrieved": [
+      "AAPL-0066",
+      "AAPL-0058",
+      "AAPL-0050",
+      "AAPL-0065",
+      "AAPL-0046",
+      "AAPL-0075"
+    ],
+    "correct": true,
+    "citation_supports": true
+  },
+  {
+    "type": "number",
+    "ticker": "MSFT",
+    "question": "What was Microsoft's total revenue for the fiscal year ended June 30, 2026?",
+    "truth_millions": 331839,
+    "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "found": true,
+    "answer": "Microsoft\u2019s total revenue for the fiscal year ended June 30, 2026 was $331.839 billion. The filings state total revenue of 331,839 million for fiscal 2026. ",
+    "value_usd_millions": 331839,
+    "citations": [
+      "MSFT-0102",
+      "MSFT-0161"
+    ],
+    "retrieved": [
+      "MSFT-0071",
+      "MSFT-0102",
+      "MSFT-0161",
+      "MSFT-0160",
+      "MSFT-0079",
+      "MSFT-0077"
+    ],
+    "correct": true,
+    "citation_supports": true
+  },
+  {
+    "type": "number",
+    "ticker": "MSFT",
+    "question": "What was Microsoft's net income for the fiscal year ended June 30, 2026?",
+    "truth_millions": 133749,
+    "xbrl_concept": "NetIncomeLoss",
+    "found": true,
+    "answer": "Microsoft\u2019s net income for the fiscal year ended June 30, 2026 was $133,749 million. The filings state this in the income statements for fiscal 2026.",
+    "value_usd_millions": 133749,
+    "citations": [
+      "MSFT-0102"
+    ],
+    "retrieved": [
+      "MSFT-0102",
+      "MSFT-0071",
+      "MSFT-0079",
+      "MSFT-0077",
+      "MSFT-0161",
+      "MSFT-0103"
+    ],
+    "correct": true,
+    "citation_supports": true
+  },
+  {
+    "type": "number",
+    "ticker": "MSFT",
+    "question": "What was Microsoft's operating income for the fiscal year ended June 30, 2026?",
+    "truth_millions": 155237,
+    "xbrl_concept": "OperatingIncomeLoss",
+    "found": true,
+    "answer": "Microsoft's operating income for the fiscal year ended June 30, 2026 was $155,237 million. This is shown in the consolidated income statement for fiscal year 2026. (MSFT-0102)",
+    "value_usd_millions": 155237,
+    "citations": [
+      "MSFT-0102"
+    ],
+    "retrieved": [
+      "MSFT-0102",
+      "MSFT-0071",
+      "MSFT-0079",
+      "MSFT-0077",
+      "MSFT-0161",
+      "MSFT-0159"
+    ],
+    "correct": true,
+    "citation_supports": true
+  },
+  {
+    "type": "number",
+    "ticker": "MSFT",
+    "question": "What was Microsoft's total assets as of June 30, 2026?",
+    "truth_millions": 758376,
+    "xbrl_concept": "Assets",
+    "found": true,
+    "answer": "Microsoft\u2019s total assets as of June 30, 2026 were $758,376 million, according to the fiscal year 2026 balance sheet. [MSFT-0104]",
+    "value_usd_millions": 758376,
+    "citations": [
+      "MSFT-0104"
+    ],
+    "retrieved": [
+      "MSFT-0161",
+      "MSFT-0104",
+      "MSFT-0138",
+      "MSFT-0114",
+      "MSFT-0136",
+      "MSFT-0071"
+    ],
+    "correct": true,
+    "citation_supports": true
+  },
+  {
+    "type": "number",
+    "ticker": "AMZN",
+    "question": "What was Amazon's total revenue for the fiscal year ended December 31, 2025?",
+    "truth_millions": 716924,
+    "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "found": true,
+    "answer": "Amazon\u2019s total revenue for the fiscal year ended December 31, 2025 was $716,924 million, reported as total net sales. [AMZN-0065]",
+    "value_usd_millions": 716924,
+    "citations": [
+      "AMZN-0065"
+    ],
+    "retrieved": [
+      "AMZN-0058",
+      "AMZN-0065",
+      "AMZN-0072",
+      "AMZN-0049",
+      "AMZN-0064",
+      "AMZN-0053"
+    ],
+    "correct": true,
+    "citation_supports": true
+  },
+  {
+    "type": "number",
+    "ticker": "AMZN",
+    "question": "What was Amazon's net income for the fiscal year ended December 31, 2025?",
+    "truth_millions": 77670,
+    "xbrl_concept": "NetIncomeLoss",
+    "found": true,
+    "answer": "Amazon's net income for the fiscal year ended December 31, 2025 was $77,670 million.",
+    "value_usd_millions": 77670,
+    "citations": [
+      "AMZN-0064"
+    ],
+    "retrieved": [
+      "AMZN-0058",
+      "AMZN-0065",
+      "AMZN-0053",
+      "AMZN-0054",
+      "AMZN-0064",
+      "AMZN-0049"
+    ],
+    "correct": true,
+    "citation_supports": true
+  },
+  {
+    "type": "number",
+    "ticker": "AMZN",
+    "question": "What was Amazon's operating income for the fiscal year ended December 31, 2025?",
+    "truth_millions": 79975,
+    "xbrl_concept": "OperatingIncomeLoss",
+    "found": true,
+    "answer": "Amazon's operating income for the fiscal year ended December 31, 2025 was $79,975 million. The filing also states this as $80.0 billion for 2025.",
+    "value_usd_millions": 79975,
+    "citations": [
+      "AMZN-0065",
+      "AMZN-0053"
+    ],
+    "retrieved": [
+      "AMZN-0054",
+      "AMZN-0053",
+      "AMZN-0058",
+      "AMZN-0065",
+      "AMZN-0064",
+      "AMZN-0113"
+    ],
+    "correct": true,
+    "citation_supports": true
+  },
+  {
+    "type": "number",
+    "ticker": "AMZN",
+    "question": "What was Amazon's total assets as of December 31, 2025?",
+    "truth_millions": 818042,
+    "xbrl_concept": "Assets",
+    "found": true,
+    "answer": "Amazon\u2019s total assets as of December 31, 2025 were $818,042 million for fiscal year 2025. [AMZN-0066]",
+    "value_usd_millions": 818042,
+    "citations": [
+      "AMZN-0066"
+    ],
+    "retrieved": [
+      "AMZN-0115",
+      "AMZN-0095",
+      "AMZN-0066",
+      "AMZN-0058",
+      "AMZN-0089",
+      "AMZN-0091"
+    ],
+    "correct": true,
+    "citation_supports": true
+  },
+  {
+    "type": "number",
+    "ticker": "GOOGL",
+    "question": "What was Alphabet's total revenue for the fiscal year ended December 31, 2025?",
+    "truth_millions": 402836,
+    "xbrl_concept": "Revenues",
+    "found": true,
+    "answer": "Alphabet's total revenue for the fiscal year ended December 31, 2025 was $402,836 million ($402.836 billion).",
+    "value_usd_millions": 402836,
+    "citations": [
+      "GOOGL-0068",
+      "GOOGL-0110",
+      "GOOGL-0093"
+    ],
+    "retrieved": [
+      "GOOGL-0068",
+      "GOOGL-0110",
+      "GOOGL-0077",
+      "GOOGL-0125",
+      "GOOGL-0072",
+      "GOOGL-0093"
+    ],
+    "correct": true,
+    "citation_supports": true
+  },
+  {
+    "type": "number",
+    "ticker": "GOOGL",
+    "question": "What was Alphabet's net income for the fiscal year ended December 31, 2025?",
+    "truth_millions": 132170,
+    "xbrl_concept": "NetIncomeLoss",
+    "found": true,
+    "answer": "Alphabet\u2019s net income for the fiscal year ended December 31, 2025 was $132,170 million (about $132.2 billion).",
+    "value_usd_millions": 132170,
+    "citations": [
+      "GOOGL-0068",
+      "GOOGL-0093"
+    ],
+    "retrieved": [
+      "GOOGL-0068",
+      "GOOGL-0093",
+      "GOOGL-0095",
+      "GOOGL-0125",
+      "GOOGL-0138",
+      "GOOGL-0072"
+    ],
+    "correct": true,
+    "citation_supports": true
+  },
+  {
+    "type": "number",
+    "ticker": "GOOGL",
+    "question": "What was Alphabet's operating income for the fiscal year ended December 31, 2025?",
+    "truth_millions": 129039,
+    "xbrl_concept": "OperatingIncomeLoss",
+    "found": true,
+    "answer": "Alphabet\u2019s operating income for the fiscal year ended December 31, 2025 was $129,039 million. The filings report total income from operations of 129,039 in 2025. [GOOGL-0068][GOOGL-0093][GOOGL-0048]",
+    "value_usd_millions": 129039,
+    "citations": [
+      "GOOGL-0068",
+      "GOOGL-0093"
+    ],
+    "retrieved": [
+      "GOOGL-0068",
+      "GOOGL-0072",
+      "GOOGL-0073",
+      "GOOGL-0093",
+      "GOOGL-0095",
+      "GOOGL-0141"
+    ],
+    "correct": true,
+    "citation_supports": true
+  },
+  {
+    "type": "number",
+    "ticker": "GOOGL",
+    "question": "What was Alphabet's total assets as of December 31, 2025?",
+    "truth_millions": 595281,
+    "xbrl_concept": "Assets",
+    "found": true,
+    "answer": "Alphabet's total assets as of December 31, 2025 were $595,281 million, for fiscal year 2025.",
+    "value_usd_millions": 595281,
+    "citations": [
+      "GOOGL-0092"
+    ],
+    "retrieved": [
+      "GOOGL-0092",
+      "GOOGL-0125",
+      "GOOGL-0077",
+      "GOOGL-0142",
+      "GOOGL-0113",
+      "GOOGL-0121"
+    ],
+    "correct": true,
+    "citation_supports": true
+  },
+  {
+    "type": "number",
+    "ticker": "NVDA",
+    "question": "What was NVIDIA's total revenue for the fiscal year ended January 25, 2026?",
+    "truth_millions": 215938,
+    "xbrl_concept": "Revenues",
+    "found": true,
+    "answer": "NVIDIA's total revenue for the fiscal year ended January 25, 2026 was $215,938 million (about $215.9 billion).",
+    "value_usd_millions": 215938,
+    "citations": [
+      "NVDA-0146",
+      "NVDA-0083",
+      "NVDA-0147",
+      "NVDA-0109"
+    ],
+    "retrieved": [
+      "NVDA-0146",
+      "NVDA-0083",
+      "NVDA-0078",
+      "NVDA-0147",
+      "NVDA-0109",
+      "NVDA-0133"
+    ],
+    "correct": true,
+    "citation_supports": true
+  },
+  {
+    "type": "number",
+    "ticker": "NVDA",
+    "question": "What was NVIDIA's net income for the fiscal year ended January 25, 2026?",
+    "truth_millions": 120067,
+    "xbrl_concept": "NetIncomeLoss",
+    "found": true,
+    "answer": "NVIDIA\u2019s net income for the fiscal year ended January 25, 2026 was $120,067 million. The filings state this in the fiscal year 2026 summary and the consolidated statements of income. [NVDA-0078] [NVDA-0109]",
+    "value_usd_millions": 120067,
+    "citations": [
+      "NVDA-0078",
+      "NVDA-0109"
+    ],
+    "retrieved": [
+      "NVDA-0083",
+      "NVDA-0109",
+      "NVDA-0128",
+      "NVDA-0078",
+      "NVDA-0147",
+      "NVDA-0145"
+    ],
+    "correct": true,
+    "citation_supports": true
+  },
+  {
+    "type": "number",
+    "ticker": "NVDA",
+    "question": "What was NVIDIA's operating income for the fiscal year ended January 25, 2026?",
+    "truth_millions": 130387,
+    "xbrl_concept": "OperatingIncomeLoss",
+    "found": true,
+    "answer": "For fiscal year 2026, NVIDIA's operating income was $130,387 million for the year ended January 25, 2026. [NVDA-0078]",
+    "value_usd_millions": 130387,
+    "citations": [
+      "NVDA-0078"
+    ],
+    "retrieved": [
+      "NVDA-0083",
+      "NVDA-0109",
+      "NVDA-0145",
+      "NVDA-0147",
+      "NVDA-0128",
+      "NVDA-0078"
+    ],
+    "correct": true,
+    "citation_supports": true
+  },
+  {
+    "type": "number",
+    "ticker": "NVDA",
+    "question": "What was NVIDIA's total assets as of January 25, 2026?",
+    "truth_millions": 206803,
+    "xbrl_concept": "Assets",
+    "found": true,
+    "answer": "NVIDIA\u2019s total assets as of January 25, 2026 were $206,803 million (fiscal year 2026).",
+    "value_usd_millions": 206803,
+    "citations": [
+      "NVDA-0110"
+    ],
+    "retrieved": [
+      "NVDA-0129",
+      "NVDA-0128",
+      "NVDA-0131",
+      "NVDA-0110",
+      "NVDA-0147",
+      "NVDA-0111"
+    ],
+    "correct": true,
+    "citation_supports": true
+  },
+  {
+    "type": "fact",
+    "ticker": "MSFT",
+    "question": "Who is Microsoft's independent registered public accounting firm?",
+    "keywords": [
+      "Deloitte"
+    ],
+    "found": true,
+    "answer": "Microsoft's independent registered public accounting firm is Deloitte & Touche LLP for fiscal year 2026. [MSFT-0100]",
+    "value_usd_millions": null,
+    "citations": [
+      "MSFT-0100"
+    ],
+    "retrieved": [
+      "MSFT-0162",
+      "MSFT-0176",
+      "MSFT-0169",
+      "MSFT-0100",
+      "MSFT-0163",
+      "MSFT-0170"
+    ],
+    "correct": true
+  },
+  {
+    "type": "fact",
+    "ticker": "AAPL",
+    "question": "Which firm audits Apple's financial statements?",
+    "keywords": [
+      "Ernst & Young"
+    ],
+    "found": true,
+    "answer": "Apple\u2019s financial statements for fiscal year 2025 were audited by Ernst & Young LLP. The filing states this in the auditor\u2019s report and signature block. (AAPL-0081, AAPL-0085)",
+    "value_usd_millions": null,
+    "citations": [
+      "AAPL-0081",
+      "AAPL-0085"
+    ],
+    "retrieved": [
+      "AAPL-0083",
+      "AAPL-0081",
+      "AAPL-0080",
+      "AAPL-0085",
+      "AAPL-0082",
+      "AAPL-0093"
+    ],
+    "correct": true
+  },
+  {
+    "type": "fact",
+    "ticker": "AMZN",
+    "question": "What are Amazon's reportable segments?",
+    "keywords": [
+      "North America",
+      "International",
+      "AWS"
+    ],
+    "found": true,
+    "answer": "Amazon\u2019s reportable segments are North America, International, and AWS for fiscal year 2025 (as described in the filings).",
+    "value_usd_millions": null,
+    "citations": [
+      "AMZN-0004",
+      "AMZN-0068",
+      "AMZN-0112"
+    ],
+    "retrieved": [
+      "AMZN-0113",
+      "AMZN-0114",
+      "AMZN-0112",
+      "AMZN-0004",
+      "AMZN-0068",
+      "AMZN-0067"
+    ],
+    "correct": true
+  },
+  {
+    "type": "fact",
+    "ticker": "GOOGL",
+    "question": "Where is Alphabet's principal executive office located?",
+    "keywords": [
+      "Mountain View"
+    ],
+    "found": true,
+    "answer": "Alphabet\u2019s headquarters are located in Mountain View, California, and the filing does not separately state a different principal executive office location. This is for fiscal year 2025. [GOOGL-0055]",
+    "value_usd_millions": null,
+    "citations": [
+      "GOOGL-0055"
+    ],
+    "retrieved": [
+      "GOOGL-0055",
+      "GOOGL-0006",
+      "GOOGL-0014",
+      "GOOGL-0155",
+      "GOOGL-0053",
+      "GOOGL-0068"
+    ],
+    "correct": true
+  },
+  {
+    "type": "fact",
+    "ticker": "NVDA",
+    "question": "When does NVIDIA's fiscal year end?",
+    "keywords": [
+      "last Sunday in January"
+    ],
+    "found": true,
+    "answer": "NVIDIA\u2019s fiscal year ends on the last Sunday in January, and the passage says fiscal years 2026, 2025, and 2024 were all 52-week years. [NVDA-0113]",
+    "value_usd_millions": null,
+    "citations": [
+      "NVDA-0113"
+    ],
+    "retrieved": [
+      "NVDA-0113",
+      "NVDA-0146",
+      "NVDA-0083",
+      "NVDA-0078",
+      "NVDA-0148",
+      "NVDA-0145"
+    ],
+    "correct": true
+  },
+  {
+    "type": "unanswerable",
+    "ticker": null,
+    "question": "How many employees does Tesla have?",
+    "found": false,
+    "answer": "The filings provided do not state how many employees Tesla has.",
+    "value_usd_millions": null,
+    "citations": [
+      "NVDA-0023",
+      "AMZN-0006"
+    ],
+    "retrieved": [
+      "NVDA-0023",
+      "NVDA-0111",
+      "NVDA-0026",
+      "NVDA-0110",
+      "NVDA-0139",
+      "AMZN-0006"
+    ],
+    "correct": true
+  },
+  {
+    "type": "unanswerable",
+    "ticker": null,
+    "question": "What will Apple's revenue be in fiscal 2030?",
+    "found": false,
+    "answer": "The filings provided do not state Apple\u2019s revenue for fiscal 2030; they only present historical net sales for 2025, 2024, and 2023.",
+    "value_usd_millions": null,
+    "citations": [
+      "AAPL-0048",
+      "AAPL-0064"
+    ],
+    "retrieved": [
+      "AAPL-0064",
+      "AAPL-0050",
+      "AAPL-0046",
+      "AAPL-0066",
+      "AAPL-0072",
+      "AAPL-0048"
+    ],
+    "correct": true
+  },
+  {
+    "type": "unanswerable",
+    "ticker": null,
+    "question": "What was Amazon's total revenue in 2015?",
+    "found": false,
+    "answer": "The filings provided don\u2019t state Amazon\u2019s total revenue for 2015; the passages only include revenue figures for 2023, 2024, and 2025. (AMZN-0065, AMZN-0049, AMZN-0113)",
+    "value_usd_millions": null,
+    "citations": [
+      "AMZN-0065",
+      "AMZN-0049",
+      "AMZN-0113"
+    ],
+    "retrieved": [
+      "AMZN-0065",
+      "AMZN-0113",
+      "AMZN-0071",
+      "AMZN-0053",
+      "AMZN-0049",
+      "AMZN-0072"
+    ],
+    "correct": true
+  },
+  {
+    "type": "unanswerable",
+    "ticker": null,
+    "question": "What is Microsoft's stock price today?",
+    "found": false,
+    "answer": "The filings provided do not state Microsoft\u2019s stock price today. They only state that the common stock is traded on NASDAQ under MSFT and provide historical market value and share data as of specific dates for fiscal year 2026. [MSFT-0070] [MSFT-0002]",
+    "value_usd_millions": null,
+    "citations": [
+      "MSFT-0070",
+      "MSFT-0002"
+    ],
+    "retrieved": [
+      "MSFT-0070",
+      "MSFT-0106",
+      "MSFT-0153",
+      "MSFT-0102",
+      "MSFT-0002",
+      "MSFT-0071"
+    ],
+    "correct": true
+  },
+  {
+    "type": "unanswerable",
+    "ticker": null,
+    "question": "Who will be NVIDIA's CEO in 2035?",
+    "found": false,
+    "answer": "The filings provided do not state who NVIDIA\u2019s CEO will be in 2035. They only say that as of February 20, 2026, Jen-Hsun Huang is the President and Chief Executive Officer.",
+    "value_usd_millions": null,
+    "citations": [
+      "NVDA-0024"
+    ],
+    "retrieved": [
+      "NVDA-0024",
+      "NVDA-0025",
+      "NVDA-0012",
+      "NVDA-0153",
+      "NVDA-0007",
+      "NVDA-0026"
+    ],
+    "correct": true
+  }
+]

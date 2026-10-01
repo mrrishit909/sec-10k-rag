@@ -1,0 +1,86 @@
+[
+  {
+    "mode": "keyword",
+    "k": 4,
+    "hits": 14,
+    "of": 25,
+    "recall_pct": 56.0
+  },
+  {
+    "mode": "keyword",
+    "k": 6,
+    "hits": 14,
+    "of": 25,
+    "recall_pct": 56.0
+  },
+  {
+    "mode": "keyword",
+    "k": 8,
+    "hits": 15,
+    "of": 25,
+    "recall_pct": 60.0
+  },
+  {
+    "mode": "keyword",
+    "k": 10,
+    "hits": 16,
+    "of": 25,
+    "recall_pct": 64.0
+  },
+  {
+    "mode": "vector",
+    "k": 4,
+    "hits": 23,
+    "of": 25,
+    "recall_pct": 92.0
+  },
+  {
+    "mode": "vector",
+    "k": 6,
+    "hits": 25,
+    "of": 25,
+    "recall_pct": 100.0
+  },
+  {
+    "mode": "vector",
+    "k": 8,
+    "hits": 25,
+    "of": 25,
+    "recall_pct": 100.0
+  },
+  {
+    "mode": "vector",
+    "k": 10,
+    "hits": 25,
+    "of": 25,
+    "recall_pct": 100.0
+  },
+  {
+    "mode": "hybrid",
+    "k": 4,
+    "hits": 19,
+    "of": 25,
+    "recall_pct": 76.0
+  },
+  {
+    "mode": "hybrid",
+    "k": 6,
+    "hits": 21,
+    "of": 25,
+    "recall_pct": 84.0
+  },
+  {
+    "mode": "hybrid",
+    "k": 8,
+    "hits": 22,
+    "of": 25,
+    "recall_pct": 88.0
+  },
+  {
+    "mode": "hybrid",
+    "k": 10,
+    "hits": 25,
+    "of": 25,
+    "recall_pct": 100.0
+  }
+]

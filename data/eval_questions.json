@@ -1,0 +1,209 @@
+[
+  {
+    "type": "number",
+    "ticker": "AAPL",
+    "question": "What was Apple's total revenue for the fiscal year ended September 27, 2025?",
+    "truth_millions": 416161,
+    "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  {
+    "type": "number",
+    "ticker": "AAPL",
+    "question": "What was Apple's net income for the fiscal year ended September 27, 2025?",
+    "truth_millions": 112010,
+    "xbrl_concept": "NetIncomeLoss"
+  },
+  {
+    "type": "number",
+    "ticker": "AAPL",
+    "question": "What was Apple's operating income for the fiscal year ended September 27, 2025?",
+    "truth_millions": 133050,
+    "xbrl_concept": "OperatingIncomeLoss"
+  },
+  {
+    "type": "number",
+    "ticker": "AAPL",
+    "question": "What was Apple's total assets as of September 27, 2025?",
+    "truth_millions": 359241,
+    "xbrl_concept": "Assets"
+  },
+  {
+    "type": "number",
+    "ticker": "MSFT",
+    "question": "What was Microsoft's total revenue for the fiscal year ended June 30, 2026?",
+    "truth_millions": 331839,
+    "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  {
+    "type": "number",
+    "ticker": "MSFT",
+    "question": "What was Microsoft's net income for the fiscal year ended June 30, 2026?",
+    "truth_millions": 133749,
+    "xbrl_concept": "NetIncomeLoss"
+  },
+  {
+    "type": "number",
+    "ticker": "MSFT",
+    "question": "What was Microsoft's operating income for the fiscal year ended June 30, 2026?",
+    "truth_millions": 155237,
+    "xbrl_concept": "OperatingIncomeLoss"
+  },
+  {
+    "type": "number",
+    "ticker": "MSFT",
+    "question": "What was Microsoft's total assets as of June 30, 2026?",
+    "truth_millions": 758376,
+    "xbrl_concept": "Assets"
+  },
+  {
+    "type": "number",
+    "ticker": "AMZN",
+    "question": "What was Amazon's total revenue for the fiscal year ended December 31, 2025?",
+    "truth_millions": 716924,
+    "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  {
+    "type": "number",
+    "ticker": "AMZN",
+    "question": "What was Amazon's net income for the fiscal year ended December 31, 2025?",
+    "truth_millions": 77670,
+    "xbrl_concept": "NetIncomeLoss"
+  },
+  {
+    "type": "number",
+    "ticker": "AMZN",
+    "question": "What was Amazon's operating income for the fiscal year ended December 31, 2025?",
+    "truth_millions": 79975,
+    "xbrl_concept": "OperatingIncomeLoss"
+  },
+  {
+    "type": "number",
+    "ticker": "AMZN",
+    "question": "What was Amazon's total assets as of December 31, 2025?",
+    "truth_millions": 818042,
+    "xbrl_concept": "Assets"
+  },
+  {
+    "type": "number",
+    "ticker": "GOOGL",
+    "question": "What was Alphabet's total revenue for the fiscal year ended December 31, 2025?",
+    "truth_millions": 402836,
+    "xbrl_concept": "Revenues"
+  },
+  {
+    "type": "number",
+    "ticker": "GOOGL",
+    "question": "What was Alphabet's net income for the fiscal year ended December 31, 2025?",
+    "truth_millions": 132170,
+    "xbrl_concept": "NetIncomeLoss"
+  },
+  {
+    "type": "number",
+    "ticker": "GOOGL",
+    "question": "What was Alphabet's operating income for the fiscal year ended December 31, 2025?",
+    "truth_millions": 129039,
+    "xbrl_concept": "OperatingIncomeLoss"
+  },
+  {
+    "type": "number",
+    "ticker": "GOOGL",
+    "question": "What was Alphabet's total assets as of December 31, 2025?",
+    "truth_millions": 595281,
+    "xbrl_concept": "Assets"
+  },
+  {
+    "type": "number",
+    "ticker": "NVDA",
+    "question": "What was NVIDIA's total revenue for the fiscal year ended January 25, 2026?",
+    "truth_millions": 215938,
+    "xbrl_concept": "Revenues"
+  },
+  {
+    "type": "number",
+    "ticker": "NVDA",
+    "question": "What was NVIDIA's net income for the fiscal year ended January 25, 2026?",
+    "truth_millions": 120067,
+    "xbrl_concept": "NetIncomeLoss"
+  },
+  {
+    "type": "number",
+    "ticker": "NVDA",
+    "question": "What was NVIDIA's operating income for the fiscal year ended January 25, 2026?",
+    "truth_millions": 130387,
+    "xbrl_concept": "OperatingIncomeLoss"
+  },
+  {
+    "type": "number",
+    "ticker": "NVDA",
+    "question": "What was NVIDIA's total assets as of January 25, 2026?",
+    "truth_millions": 206803,
+    "xbrl_concept": "Assets"
+  },
+  {
+    "type": "fact",
+    "ticker": "MSFT",
+    "question": "Who is Microsoft's independent registered public accounting firm?",
+    "keywords": [
+      "Deloitte"
+    ]
+  },
+  {
+    "type": "fact",
+    "ticker": "AAPL",
+    "question": "Which firm audits Apple's financial statements?",
+    "keywords": [
+      "Ernst & Young"
+    ]
+  },
+  {
+    "type": "fact",
+    "ticker": "AMZN",
+    "question": "What are Amazon's reportable segments?",
+    "keywords": [
+      "North America",
+      "International",
+      "AWS"
+    ]
+  },
+  {
+    "type": "fact",
+    "ticker": "GOOGL",
+    "question": "Where is Alphabet's principal executive office located?",
+    "keywords": [
+      "Mountain View"
+    ]
+  },
+  {
+    "type": "fact",
+    "ticker": "NVDA",
+    "question": "When does NVIDIA's fiscal year end?",
+    "keywords": [
+      "last Sunday in January"
+    ]
+  },
+  {
+    "type": "unanswerable",
+    "ticker": null,
+    "question": "How many employees does Tesla have?"
+  },
+  {
+    "type": "unanswerable",
+    "ticker": null,
+    "question": "What will Apple's revenue be in fiscal 2030?"
+  },
+  {
+    "type": "unanswerable",
+    "ticker": null,
+    "question": "What was Amazon's total revenue in 2015?"
+  },
+  {
+    "type": "unanswerable",
+    "ticker": null,
+    "question": "What is Microsoft's stock price today?"
+  },
+  {
+    "type": "unanswerable",
+    "ticker": null,
+    "question": "Who will be NVIDIA's CEO in 2035?"
+  }
+]

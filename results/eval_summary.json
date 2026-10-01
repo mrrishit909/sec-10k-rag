@@ -1,0 +1,13 @@
+{
+  "model": "gpt-5.4-mini",
+  "questions": 30,
+  "seconds": 50.2,
+  "cost_usd": 0.1006,
+  "in_tokens": 115794,
+  "out_tokens": 3191,
+  "number_correct": "20/20",
+  "fact_correct": "5/5",
+  "unanswerable_correct": "5/5",
+  "number_citation_supports": "20/20",
+  "overall_correct_pct": 100.0
+}
